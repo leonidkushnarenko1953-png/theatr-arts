@@ -1,0 +1,194 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Theatrum Laboratorium",
+      "persona": "E1 - The Anti-AI Designer",
+      "tone": "Intellectual, Atmospheric, Experimental, Dramatic",
+      "theme_strategy": "Dark Mode Only (The Black Box)"
+    },
+    "typography": {
+      "headings": {
+        "font_family": "Playfair Display, serif",
+        "weights": ["400", "700", "900"],
+        "usage": "Main titles, category headers, dramatic statements",
+        "letter_spacing": "tracking-tight"
+      },
+      "body": {
+        "font_family": "Manrope, sans-serif",
+        "weights": ["300", "400", "500", "600"],
+        "usage": "UI elements, editor text, general content",
+        "letter_spacing": "tracking-normal"
+      },
+      "mono": {
+        "font_family": "JetBrains Mono, monospace",
+        "weights": ["400"],
+        "usage": "Tags, technical data, AI prompts",
+        "letter_spacing": "tracking-wide"
+      }
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "default": "#0a0a0a",
+          "paper": "#121212",
+          "subtle": "#1a1a1a"
+        },
+        "foreground": {
+          "default": "#ededed",
+          "muted": "#a1a1aa"
+        },
+        "primary": {
+          "default": "#D4AF37",
+          "hover": "#B5952F",
+          "foreground": "#000000",
+          "description": "Gold/Brass - representing classic theater, instruments, and value"
+        },
+        "secondary": {
+          "default": "#7B61FF",
+          "hover": "#6A51E0",
+          "foreground": "#FFFFFF",
+          "description": "Electric Violet - representing AI, innovation, and the experimental lab"
+        },
+        "accent": {
+          "default": "#C0C0C0",
+          "description": "Silver - for subtle highlights"
+        },
+        "destructive": {
+          "default": "#7f1d1d",
+          "foreground": "#fef2f2"
+        }
+      },
+      "gradients": {
+        "hero": "linear-gradient(to bottom right, #0a0a0a, #1a1a1a)",
+        "gold_glow": "radial-gradient(circle at center, rgba(212, 175, 55, 0.15), transparent 70%)",
+        "ai_glow": "radial-gradient(circle at center, rgba(123, 97, 255, 0.15), transparent 70%)"
+      }
+    },
+    "spacing": {
+      "scale": "Tailwind default but doubled for breathing room",
+      "container_padding": "p-8 md:p-12 lg:p-16",
+      "grid_gap": "gap-6 md:gap-8"
+    },
+    "visual_enhancers": {
+      "glassmorphism": {
+        "default": "bg-black/40 backdrop-blur-xl border border-white/10",
+        "heavy": "bg-black/60 backdrop-blur-2xl border border-white/5"
+      },
+      "borders": {
+        "subtle": "border-white/10",
+        "active": "border-primary/50"
+      },
+      "shadows": {
+        "glow": "0 0 20px -5px rgba(212, 175, 55, 0.15)",
+        "ai_glow": "0 0 20px -5px rgba(123, 97, 255, 0.15)"
+      },
+      "textures": {
+        "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+      }
+    },
+    "layout_strategies": {
+      "dashboard": "Bento Grid (Mode A - Tetris)",
+      "editor": "Split Pane (Editor Left, AI/Context Right)",
+      "auth": "Split Screen (Visual Left, Form Right)"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-none uppercase tracking-widest font-bold text-xs px-8 py-4 transition-all duration-300",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/90 rounded-none uppercase tracking-widest font-bold text-xs px-8 py-4",
+      "outline": "border border-white/20 bg-transparent hover:bg-white/5 text-foreground rounded-none uppercase tracking-widest text-xs px-8 py-4",
+      "ghost": "hover:bg-white/5 text-foreground rounded-none uppercase tracking-widest text-xs px-4 py-2"
+    },
+    "cards": {
+      "default": "bg-card text-card-foreground border border-border/40 rounded-none p-6 hover:border-primary/30 transition-colors duration-300 relative overflow-hidden group",
+      "interactive": "cursor-pointer hover:-translate-y-1 transition-transform duration-300"
+    },
+    "inputs": {
+      "default": "bg-black/20 border-white/10 focus:border-primary/50 rounded-none h-12 px-4 text-foreground placeholder:text-muted-foreground/50"
+    },
+    "navigation": {
+      "sidebar": "fixed left-0 top-0 h-full w-64 bg-background border-r border-white/5 z-50 hidden md:flex flex-col",
+      "mobile": "md:hidden fixed bottom-0 w-full bg-background/90 backdrop-blur-lg border-t border-white/10 z-50"
+    }
+  },
+  "assets": {
+    "images": {
+      "music_arrangement": {
+        "url": "https://images.unsplash.com/photo-1680594517393-45fc17e31743?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxvcmNoZXN0cmElMjBzaGVldCUyMG11c2ljJTIwY2xvc2UlMjB1cCUyMGRhcmslMjBtb29keXxlbnwwfHx8fDE3NzAxMDMwNDN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Sheet music close up",
+        "category": "Аранжирование музыки"
+      },
+      "literature": {
+        "url": "https://images.unsplash.com/photo-1735893066935-2b7995bab10d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwdHlwZXdyaXRlciUyMHNjcmlwdCUyMHBhcGVyJTIwY2xvc2UlMjB1cCUyMGRyYW1hdGljJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzcwMTAzMDY4fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Vintage typewriter script",
+        "category": "Литературный аспект"
+      },
+      "mythology": {
+        "url": "https://images.unsplash.com/photo-1718587681557-08ebcdac0efe?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwzfHxhbmNpZW50JTIwZ3JlZWslMjB0aGVhdHJlJTIwbWFzayUyMGRyYW1hdGljJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzcwMTAzMDQ3fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Greek mask dramatic lighting",
+        "category": "Мифология"
+      },
+      "directing": {
+        "url": "https://images.unsplash.com/photo-1744966912086-b9eb89afbf79?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHx0aGVhdHJlJTIwc3RhZ2UlMjBzcG90bGlnaHQlMjBlbXB0eSUyMGRhcmt8ZW58MHx8fHwxNzcwMTAzMDQ5fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Stage spotlight",
+        "category": "Режиссура и сценография"
+      },
+      "costumes": {
+        "url": "https://images.unsplash.com/photo-1700547949736-024ad8cb56cd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxjb3N0dW1lJTIwZGVzaWduJTIwZmFicmljJTIwdGV4dHVyZSUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzcwMTAzMDUzfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Fabric texture close up",
+        "category": "Костюмы и декорации"
+      },
+      "auth_hero": {
+        "url": "https://images.unsplash.com/photo-1524629802380-04f8ec63f471?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHx0aGVhdHJlJTIwc3RhZ2UlMjBzcG90bGlnaHQlMjBlbXB0eSUyMGRhcmt8ZW58MHx8fHwxNzcwMTAzMDQ5fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Dark theater seats"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, size 20px or 24px"
+    }
+  },
+  "instructions_to_main_agent": {
+    "general": [
+      "Implement a strict Dark Mode. Do not create a light mode toggle.",
+      "Use 'Playfair Display' for all headings to give a theatrical/editorial feel.",
+      "Use 'Manrope' for body text for high legibility in the editor.",
+      "Use 'JetBrains Mono' for any AI-generated code or technical tags.",
+      "The primary color is Gold (#D4AF37). Use it sparingly for high-value actions (Save, Publish).",
+      "The secondary color is Electric Violet (#7B61FF). Use it specifically for AI-related actions (Generate, Brainstorm).",
+      "Use the provided image URLs for the 5 category cards on the dashboard.",
+      "Ensure all interactive elements have data-testid attributes.",
+      "Use Shadcn UI components but override their styles to match the 'Black Box' aesthetic (remove rounded corners, use borders instead of shadows).",
+      "For the Editor, create a distraction-free environment. Dark background, light gray text."
+    ],
+    "layout_specifics": {
+      "dashboard": "Create a Bento Grid where the 'Directing' or 'Music' card is larger (col-span-2) to break symmetry.",
+      "auth_page": "Split screen. Left side: High quality theater image with a gold overlay. Right side: Minimalist form.",
+      "category_page": "Header with the category image as a parallax background. List of questions below in a clean, border-separated list."
+    },
+    "animations": {
+      "page_transition": "Fade in with slight upward movement (opacity-0 translate-y-4 -> opacity-100 translate-y-0).",
+      "hover_effects": "Cards should have a subtle border glow (gold or violet) on hover."
+    }
+  },
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts"
+  ]
+}
