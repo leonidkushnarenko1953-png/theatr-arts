@@ -209,11 +209,16 @@ async def create_question(data: QuestionCreate, user = Depends(get_current_user)
     return Question(**{k: v for k, v in question.items() if k != "_id"})
 
 @api_router.get("/questions", response_model=List[Question])
-async def get_questions(category: Optional[str] = None, user = Depends(get_current_user)):
+async def get_questions(
+    category: Optional[str] = None, 
+    limit: int = 100,
+    skip: int = 0,
+    user = Depends(get_current_user)
+):
     query = {"user_id": user["id"]}
     if category:
         query["category"] = category
-    questions = await db.questions.find(query, {"_id": 0}).sort("created_at", -1).to_list(1000)
+    questions = await db.questions.find(query, {"_id": 0}).sort("created_at", -1).skip(skip).limit(limit).to_list(limit)
     return questions
 
 @api_router.get("/questions/{question_id}", response_model=Question)
