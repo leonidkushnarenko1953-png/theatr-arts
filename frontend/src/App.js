@@ -301,10 +301,10 @@ const Dashboard = () => {
         </div>
 
         {/* Bento Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {categories.map((cat, index) => {
             const Icon = categoryIcons[cat.id] || Globe;
-            const isLarge = cat.id === "directing" || cat.id === "music";
+            const isLarge = cat.id === "directing" || cat.id === "vocal";
             
             return (
               <div
@@ -315,7 +315,7 @@ const Dashboard = () => {
                   bg-[#121212] border border-white/10
                   card-hover
                   animate-fade-in-up
-                  ${isLarge ? "lg:col-span-2 lg:row-span-1" : ""}
+                  ${isLarge ? "lg:col-span-2" : ""}
                 `}
                 style={{ animationDelay: `${index * 0.1}s` }}
                 data-testid={`category-card-${cat.id}`}
