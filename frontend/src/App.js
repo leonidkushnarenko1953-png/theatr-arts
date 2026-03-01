@@ -3,7 +3,7 @@ import "@/App.css";
 import { BrowserRouter, Routes, Route, Navigate, useNavigate, useParams } from "react-router-dom";
 import axios from "axios";
 import { Toaster, toast } from "sonner";
-import { Music, BookOpen, Globe, Clapperboard, Palette, LogOut, Plus, Sparkles, ArrowLeft, Trash2, Save, Loader2 } from "lucide-react";
+import { Music, BookOpen, Globe, Clapperboard, Palette, LogOut, Plus, Sparkles, ArrowLeft, Trash2, Save, Loader2, Mic, Wand, Volume2 } from "lucide-react";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
@@ -90,6 +90,9 @@ const categoryIcons = {
   mythology: Globe,
   directing: Clapperboard,
   costumes: Palette,
+  vocal: Mic,
+  conducting: Wand,
+  acoustics: Volume2,
 };
 
 const categoryImages = {
@@ -98,6 +101,9 @@ const categoryImages = {
   mythology: "https://images.unsplash.com/photo-1718587681557-08ebcdac0efe?w=800&q=80",
   directing: "https://images.unsplash.com/photo-1744966912086-b9eb89afbf79?w=800&q=80",
   costumes: "https://images.unsplash.com/photo-1700547949736-024ad8cb56cd?w=800&q=80",
+  vocal: "https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=800&q=80",
+  conducting: "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=800&q=80",
+  acoustics: "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=800&q=80",
 };
 
 // Auth Page
